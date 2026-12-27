@@ -62,3 +62,4 @@ Set a custom Save Path under the Paths tab on day one. It keeps saves inside the
 ScummVM is an open source project maintained by its community; game titles and trademarks belong to their respective publishers. This page is an independent write-up and is not affiliated with or endorsed by the ScummVM team.
 
 <!-- m:d52a89a4c0 -->
+
